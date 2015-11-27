@@ -1,4 +1,4 @@
-Welcome to the **numberToWordsMultiLanguage** wiki!
+Welcome to the **numberToWordsMultiLanguage** for **PHP** wiki!
 
 You can convert any number (currently not larger than 999 billion! it's just a matter of adding several more line of languages to support more. You can see the example.php to see how it works; nevertheless, here are some more explanations:
 
