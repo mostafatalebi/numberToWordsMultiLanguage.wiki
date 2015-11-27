@@ -24,10 +24,12 @@ NumberToWordsLanguage.php => A class responsible for handling linguistic operati
 configurations.php => [Currently Unused]
 
 **Version 0.0.1**
+
 Languages Supported:
 English(en), Persian(fa)
 
 **Features of Version 0.0.1:**
+
 -Ability to change language equivalences through languages.php file
 -Changing the language on the fly
 -Control over conjunctions per language and per digits length (1,2,3)
